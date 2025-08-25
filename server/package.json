@@ -1,0 +1,16 @@
+{
+  "name": "bibloteka-sqlite",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "morgan": "^1.10.0",
+    "better-sqlite3": "^9.6.0",
+    "sql.js": "^1.10.2",
+    "node-fetch": "^3.3.2"
+  }
+}
